@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Shivansh Shukla | Techverra & Oryzene Portfolio</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #0f172a;
+      color: #e5e7eb;
+      line-height: 1.6;
+    }
+    header {
+      background: linear-gradient(135deg, #1e293b, #020617);
+      padding: 60px 20px;
+      text-align: center;
+    }
+    .profile-pic {
+      width: 170px;
+      height: 170px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 4px solid #38bdf8;
+      margin-bottom: 20px;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.5);
+    }
+    header h1 {
+      margin: 0;
+      font-size: 2.8rem;
+      color: #38bdf8;
+    }
+    header h2 {
+      margin: 10px 0 0;
+      font-weight: normal;
+      color: #cbd5e1;
+      font-size: 1.2rem;
+    }
+    header p {
+      color: #94a3b8;
+      max-width: 700px;
+      margin: 15px auto 0;
+    }
+    section {
+      padding: 50px 20px;
+      max-width: 1100px;
+      margin: auto;
+    }
+    .card {
+      background: #020617;
+      border-radius: 14px;
+      padding: 30px;
+      margin-bottom: 25px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.4);
+    }
+    h3 {
+      color: #38bdf8;
+      margin-top: 0;
+    }
+    ul {
+      padding-left: 20px;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+    .btn {
+      display: inline-block;
+      padding: 12px 25px;
+      background: #38bdf8;
+      color: #020617;
+      text-decoration: none;
+      border-radius: 25px;
+      font-weight: bold;
+      margin-top: 15px;
+      margin-right: 10px;
+    }
+    .btn:hover {
+      background: #0ea5e9;
+    }
+    footer {
+      text-align: center;
+      padding: 25px;
+      background: #020617;
+      color: #94a3b8;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <img src="shivansh.jpg" alt="Shivansh Shukla" class="profile-pic" />
+
+  <h1>Shivansh Shukla</h1>
+  <h2>Digital Branding & Website Builder & Consultant  
+      | Founder – Techverra & Oryzene Esports</h2>
+
+  <p>
+    I help businesses grow online with professional websites and digital branding solutions,  
+    while also building competitive gaming communities through Oryzene Esports.
+  </p>
+
+  <a class="btn" href="https://wa.me/91XXXXXXXXXX">WhatsApp</a>
+  <a class="btn" href="mailto:shivanshshukla8948@gmail.com">Email</a>
+  <a class="btn" href="https://www.linkedin.com/in/shivansh-shukla-57b732228" target="_blank">LinkedIn</a>
+</header>
+
+<section>
+  <div class="card">
+    <h3>About Me</h3>
+    <p>
+      Hi, I’m Shivansh Shukla, a digital branding and website builder & consultant from India.  
+      I specialize in helping local businesses and startups build a strong online presence  
+      through modern websites, branding strategies, and growth-focused digital solutions.
+    </p>
+    <p>
+      I am also the Founder of <b>Oryzene Esports</b>, an esports organization dedicated to  
+      building grassroots gaming communities, organizing LAN events, hosting tournaments,  
+      and supporting emerging esports talent.
+    </p>
+    <p>
+      My mission is to combine technology, creativity, and community building to create  
+      long-term value for businesses and gamers alike.
+    </p>
+  </div>
+</section>
+
+<section>
+  <div class="card">
+    <h3>Organizations</h3>
+    <ul>
+      <li><b>Techverra</b> – Digital Branding & Website Solutions Agency</li>
+      <li><b>Oryzene Esports</b> – Esports Organization & Gaming Events Platform</li>
+    </ul>
+  </div>
+</section>
+
+<section>
+  <div class="card">
+    <h3>Services (Techverra)</h3>
+    <ul>
+      <li>Website Design & Development</li>
+      <li>Digital Branding & Logo Design</li>
+      <li>Google Business Profile Setup</li>
+      <li>WhatsApp Business Setup</li>
+      <li>Social Media Setup</li>
+      <li>SEO Optimization</li>
+      <li>Website Maintenance</li>
+    </ul>
+  </div>
+</section>
+
+<section>
+  <div class="card">
+    <h3>Oryzene Esports – Work & Vision</h3>
+    <ul>
+      <li>LAN Events (Valorant, Tekken 8)</li>
+      <li>Gaming Community Building</li>
+      <li>Sponsorship & Brand Collaborations</li>
+      <li>Influencer Marketing</li>
+    </ul>
+  </div>
+</section>
+
+<section>
+  <div class="card">
+    <h3>Contact Me</h3>
+    <p><b>Email:</b> shivanshshukla8948@gmail.com</p>
+    <p><b>LinkedIn:</b> 
+      <a href="https://www.linkedin.com/in/shivansh-shukla-57b732228" target="_blank" style="color:#38bdf8;">
+        linkedin.com/in/shivansh-shukla-57b732228
+      </a>
+    </p>
+  </div>
+</section>
+
+<footer>
+  © 2026 Shivansh Shukla | Techverra & Oryzene Esports  
+</footer>
+
+</body>
+</html>
